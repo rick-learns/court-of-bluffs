@@ -231,7 +231,9 @@ Every function below is exported in `baml_src/api.baml` so `baml generate` emits
 10. `live_submit_exchange(handle: int, keep_indices_csv: string) -> LiveView`
     - Submits which card indices from `prompt.exchangeOptions` (ordered as live cards first, followed by the 2 drawn cards) Seat 0 keeps during Ambassador Exchange (e.g. `"0,2"` or `"1"`). Throws `IllegalDecision` / `InvalidHandle` on invalid/duplicate indices or wrong phase.
 11. `live_free(handle: int) -> void`
-    - Releases the game handle from the registry (idempotent).
+    - Releases the game handle from the registry. Throws `InvalidHandle` if the handle is unknown or already freed.
+12. `run_arena_match(seed: int, title: string, lineup_csv: string) -> MatchReplay`
+    - Runs a 4-seat match from a comma-separated seat lineup supporting `claude:<model>`, `codex:<model>`, `agy:<model>`, `local:<model>` / `openai:<model>`, and `bot:<CardCounter|Bluffer|Skeptic|Opportunist>`. CLI seats require native execution and are rejected in browser WASM.
 
 *(Note on generated TypeScript bindings: BAML's TS generator emits nullable fields as optional `T | null | undefined`; web callers should treat `undefined` identically to `null`, and must `await` the async SDK functions for any call that executes `spawn()` / futures in browser WASM.)*
 
