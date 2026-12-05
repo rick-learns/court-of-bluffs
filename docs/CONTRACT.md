@@ -227,16 +227,20 @@ Every function below is exported in `baml_src/api.baml` so `baml generate` emits
 8. `live_submit_reaction(handle: int, kind: ReactionKind, block_role: Role?, table_talk: string) -> LiveView`
    - Submits Seat 0's `Pass | Challenge | Block` reaction.
 9. `live_submit_lose_card(handle: int, card_index: int) -> LiveView`
-   - Submits which of Seat 0's live cards (`0` or `1`) to flip face-up when losing an influence.
+   - Submits which of Seat 0's **face-down (live)** cards (`0` or `1`, indexing into live cards only, not `SeatPublic.cards`) to flip face-up when losing an influence. Throws `IllegalDecision` / `InvalidHandle` on invalid index or wrong phase.
 10. `live_submit_exchange(handle: int, keep_indices_csv: string) -> LiveView`
-    - Submits which card indices from `prompt.exchangeOptions` Seat 0 keeps during Ambassador Exchange (e.g. `"0,2"` or `"1"`).
+    - Submits which card indices from `prompt.exchangeOptions` (ordered as live cards first, followed by the 2 drawn cards) Seat 0 keeps during Ambassador Exchange (e.g. `"0,2"` or `"1"`). Throws `IllegalDecision` / `InvalidHandle` on invalid/duplicate indices or wrong phase.
 11. `live_free(handle: int) -> void`
-    - Releases the game handle from the registry.
+    - Releases the game handle from the registry (idempotent).
+
+*(Note on generated TypeScript bindings: BAML's TS generator emits nullable fields as optional `T | null | undefined`; web callers should treat `undefined` identically to `null`, and must `await` the async SDK functions for any call that executes `spawn()` / futures in browser WASM.)*
 
 ---
 
-## 5. Safety & Determinism Rules
+## 5. Safety, Rules Variant & Determinism Notes
 
-- **No secrets anywhere in source or replays.** LLM configuration reads strictly from environment variables at runtime (`env.LLM_BASE_URL`, `env.LLM_MODEL`, `env.LLM_API_KEY`).
-- **`@trace.redact` on `SeatSecret.cards`** so live hole cards never leak into BAML telemetry spans.
-- **No god files:** Keep modules focused and cohesive (`types`, `deck`, `rules`, `agents`, `llm`, `engine`, `api`, `tests` in `baml_src/`; modular components and styles in `web/src/`).
+- **No secrets anywhere in source or replays.** LLM configuration reads from environment variables at runtime (`env.LLM_BASE_URL`, `env.LLM_MODEL`, `env.LLM_API_KEY`, `env.LLM_DECISION_TIMEOUT_MS`), with a loopback-only local default (`http://127.0.0.1:18191/v1`).
+- **`@trace.redact` + `http_bodies = false`:** Live hole cards, court deck, prompts, and private thoughts are annotated `@trace.redact`, and `baml.toml` sets `[bridge] http_bodies = false` and `[pack] http_bodies = false` so network spans never record private hands.
+- **Client-side determinism note:** In browser Play Live mode, the deterministic engine runs client-side in WASM; `LiveView` redaction enforces strict display & agent-prompt secrecy (not adversarial browser DevTools anti-cheat).
+- **Single-reaction-window variant:** Each turn runs one parallel `spawn()` opponent reaction window (Challenge / Block / Pass); if a target challenges an Assassinate/Steal and fails, the action proceeds directly without opening a second block window.
+- **No god files:** Keep modules focused and cohesive (`types`, `deck`, `rules`, `agents`, `llm`, `cli_clients`, `engine`, `api`, `tests` in `baml_src/`; modular components and styles in `web/src/`).

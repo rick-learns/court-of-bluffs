@@ -20,6 +20,7 @@ from pathlib import Path
 
 SKIP_DIRS = {
     ".git",
+    ".baml",
     "node_modules",
     "dist",
     "baml_sdk",
@@ -83,26 +84,33 @@ def scan_text(label: str, text: str, denylist: list[str], findings: list[str]) -
                 findings.append(f"{label}:{lineno}: denylist token match")
 
 
-def iter_tracked_files(root: Path) -> list[Path]:
-    res = subprocess.run(
-        ["git", "-C", str(root), "ls-files", "-z"],
-        capture_output=True,
-        check=True,
-    )
+def iter_repo_files(root: Path) -> list[Path]:
+    # Scan both tracked files and untracked non-ignored files so pre-commit
+    # runs catch issues before `git add`.
+    seen: set[Path] = set()
     out: list[Path] = []
-    for raw in res.stdout.split(b"\x00"):
-        if not raw:
-            continue
-        rel = Path(raw.decode("utf-8"))
-        if any(part in SKIP_DIRS for part in rel.parts):
-            continue
-        if rel.name in SKIP_FILES or rel.suffix.lower() in BINARY_EXTS:
-            continue
-        if rel == Path("scripts/hygiene_check.py"):
-            continue
-        full = root / rel
-        if full.is_file():
-            out.append(full)
+    for extra in ([], ["--others", "--exclude-standard"]):
+        res = subprocess.run(
+            ["git", "-C", str(root), "ls-files", "-z", *extra],
+            capture_output=True,
+            check=True,
+        )
+        for raw in res.stdout.split(b"\x00"):
+            if not raw:
+                continue
+            rel = Path(raw.decode("utf-8"))
+            if rel in seen:
+                continue
+            seen.add(rel)
+            if any(part in SKIP_DIRS for part in rel.parts):
+                continue
+            if rel.name in SKIP_FILES or rel.suffix.lower() in BINARY_EXTS:
+                continue
+            if rel == Path("scripts/hygiene_check.py"):
+                continue
+            full = root / rel
+            if full.is_file():
+                out.append(full)
     return out
 
 
@@ -117,7 +125,7 @@ def main() -> int:
     denylist = load_denylist(root, args.denylist_file)
     findings: list[str] = []
 
-    for path in iter_tracked_files(root):
+    for path in iter_repo_files(root):
         try:
             text = path.read_text(encoding="utf-8")
         except UnicodeDecodeError:

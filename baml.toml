@@ -1,6 +1,12 @@
 [package]
 name = "court_of_bluffs"
 
+[bridge]
+http_bodies = false
+
+[pack]
+http_bodies = false
+
 [generator.web]
 output_type = "typescript/web"
 output_dir = "web/src"
