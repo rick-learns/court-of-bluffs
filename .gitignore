@@ -1,0 +1,12 @@
+node_modules/
+web/dist/
+web/src/baml_sdk/
+bench/node/baml_sdk/
+bench/node/dist/
+.env
+.env.*
+.scrub-denylist
+.shots/
+*.log
+.DS_Store
+__pycache__/

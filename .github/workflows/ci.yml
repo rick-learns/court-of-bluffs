@@ -1,0 +1,57 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+          cache: "npm"
+          cache-dependency-path: |
+            web/package-lock.json
+            bench/node/package-lock.json
+
+      - name: Install BAML 0.26.0
+        run: |
+          curl -fsSL https://pkg.boundaryml.com/install.sh | sh -s -- --yes --version 0.26.0
+          echo "$HOME/.baml/bin" >> "$GITHUB_PATH"
+
+      - name: BAML format check
+        run: baml fmt --check
+
+      - name: BAML typecheck & tests
+        run: |
+          baml check
+          baml test
+          baml codequality --functions
+
+      - name: Generate TypeScript SDKs
+        run: baml generate
+
+      - name: Node bridge verification
+        run: |
+          cd bench/node && npm ci
+          cd ../../web && npm ci && npm run test
+
+      - name: Web typecheck & production build
+        run: |
+          cd web
+          npm run typecheck
+          npm run build
+
+      - name: Safety & hygiene check
+        run: python3 scripts/hygiene_check.py --git-log
