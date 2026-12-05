@@ -592,16 +592,21 @@ test "subscription CLI adapters flatten text and build isolated calls without ru
     ]);
     assert.is_true(codex.includes("gpt-6.1-sol"));
     assert.is_true(codex.includes("model_reasoning_effort=\"low\""));
-    let agy = agy_cli_args("gemini-3-flash", "/tmp/space here/agy.log");
+    let agy = agy_cli_args("gemini-3-flash", "/tmp/space here/agy.log", "Choose.");
     assert.equal(agy.slice(0, 6), [
-        "-p",
         "--model",
         "gemini-3-flash",
-        "--mode",
-        "plan",
         "--sandbox",
+        "--disable-slash-commands",
+        "--output-format",
+        "text",
     ]);
-    assert.equal(agy[-1], "/tmp/space here/agy.log");
+    assert.equal(agy.slice(-4, agy.length()), [
+        "--log-file",
+        "/tmp/space here/agy.log",
+        "--print",
+        "Choose.",
+    ]);
     assert.equal(
         cli_output_text("  model output\n", "cli logs"),
         "model output",

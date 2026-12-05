@@ -113,21 +113,18 @@ function codex_cli_args(model: string, output_file: string) -> string[] {
     ]
 }
 
-function agy_cli_args(model: string, log_file: string) -> string[] {
+function agy_cli_args(model: string, log_file: string, prompt_text: string) -> string[] {
     [
-        "-p",
         "--model",
         model,
-        "--mode",
-        "plan",
         "--sandbox",
         "--disable-slash-commands",
-        "--input-format",
-        "text",
         "--output-format",
         "text",
         "--log-file",
         log_file,
+        "--print",
+        prompt_text,
     ]
 }
 
@@ -216,7 +213,12 @@ function cli_process_text(
     let args = if (program == "codex") {
         codex_cli_args(model, output_file)
     } else {
-        agy_cli_args(model, `${dir}/agy.log`)
+        agy_cli_args(model, `${dir}/agy.log`, prompt_text)
+    };
+    let stdin_text = if (program == "codex") {
+        prompt_text
+    } else {
+        ""
     };
     let output = baml.sys.run(
         program,
@@ -225,7 +227,7 @@ function cli_process_text(
         env = cli_environment(),
         inherit_env = false,
         timeout = baml.time.Duration.from_milliseconds(timeout_ms),
-        input = prompt_text,
+        input = stdin_text,
         capture_output = true,
     ) catch (error) {
         baml.errors.Timeout => throw error,
