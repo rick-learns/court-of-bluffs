@@ -2,6 +2,13 @@
   "format": "court-of-bluffs/manifest-1",
   "replays": [
     {
+      "id": "real-llm-qwen9b-gpu",
+      "title": "Live LLM Arena — Qwen3.5-9B (RTX 4070 Ti) vs House Bots",
+      "file": "real-llm-qwen9b-gpu.json",
+      "description": "Recorded live via BAML 0.26 run_arena_match (local,local,bot:CardCounter,bot:Bluffer) on seed 777. Every turn audited for 50-coin conservation, 15-card conservation, and zero illegal moves passed.",
+      "seed": 777
+    },
+    {
       "id": "demo-seed-42",
       "title": "The Forty-Second Masquerade",
       "file": "demo-seed-42.json",

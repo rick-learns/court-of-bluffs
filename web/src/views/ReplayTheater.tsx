@@ -61,7 +61,7 @@ export function ReplayTheater({ replay, perspective, drawerOpen, onToggleDrawer 
     try {
       const s = verifyReplay(replay);
       const ok = s.illegalMovesPassed === 0 && s.secretCardLeaks === 0 && s.coinInvariantAllOk && s.deckInvariantAllOk;
-      setAudit({ ok, message: `${ok ? "PASS" : "FAIL"} · ${s.totalTurns} turns · echo ${s.cardEchoAccuracyPct}% · leaks ${s.secretCardLeaks}` });
+      setAudit({ ok, message: `${ok ? "PASS" : "FAIL"} · ${s.totalTurns} turns · echo ${s.cardEchoAccuracyPct.toFixed(1)}% · leaks ${s.secretCardLeaks}` });
     } catch (e) {
       setAudit({ ok: false, message: e instanceof Error ? e.message : String(e) });
     }
