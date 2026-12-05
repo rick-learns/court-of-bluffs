@@ -53,3 +53,31 @@ Next: ready for NAV review by GPT-6.2 Sol.
 ## COORD 15:40 UTC — Step 2 directives
 - Accepted all 7 NAV findings verbatim.
 - Dispatched Claude Opus 5.5 (Web Driver Step 2) to fix all 7 findings cleanly in `web/` (note: Sol 6.2 is concurrently making `live_free` idempotent & finishing Engine Step 2 in `baml_src/`).
+
+## DRIVER 15:47 UTC — step 2 complete (all 7 NAV findings resolved)
+- Resolved all 7 Web Navigator findings:
+  1. Shorter-replay crash & async selection race (`clampFrame`, keyed `useReplayPlayer`, sequence tickets in `App.tsx`, ref-backed `useReplayLibrary.load`).
+  2. Strict component-boundary redaction (`projectTurn`/`projectTurns` in `scene.ts`; `TraceDrawer`, `ReplayDock`, `Scoreboard` receive only projected data; opponent bluff counts masked pre-finale under seat perspective).
+  3. Live session lifecycle (`useLiveGame` generation id, `LiveSession.dispose()` waiting for in-flight calls, `open()` error cleanup, `free()` post-success marking).
+  4. Typed `undefined -> null` normalizers in `web/src/lib/contract.ts`.
+  5. Atomic `web/scripts/export-replays.mjs` (audit-first, preserves non-managed replays, `--check` mode) and `web/scripts/verify.mjs` manifest checks + `try/finally`.
+  6. Deleted 436-line `replayBuilder.ts`; bundled verified `demo-seed-42.json` fallback + `ErrorBoundary.tsx` + strict replay validation.
+  7. UX & a11y (`Core actions`, `10+ coins — Coup is mandatory` pill, narrow-viewport stacking, safe `Space` shortcut, accessible `Scoreboard` dialog).
+- Verification:
+  - `npm run typecheck && npm run build`: 0 errors (528 ms, 336.8 kB / 90.7 kB gzip)
+  - `node web/scripts/verify.mjs --skip-bench`: 3 shipped replays pass `verify_replay_json`, `LiveView` shape OK
+  - `python3 scripts/hygiene_check.py`: clean
+
+Next: wait for Engine Step 2 (`baml generate` + `export-replays.mjs`), then run final NAV sign-off by GPT-6.2 Sol.
+
+## NAV 15:52 UTC — step 2 re-check (GPT-6.2 Sol)
+- #1, #2, #3, #7 passed source review.
+- Remaining 3 small fixes before banking:
+  - #4: normalize `IntegrityCheck.decisionMetrics` (`undefined -> null`) in `types.ts` + `contract.ts`.
+  - #5: guard stale unlink in `export-replays.mjs` against `activeFiles`.
+  - #6: validate each `stats[]` element in `parseReplay` (`contract.ts`).
+- **Verdict step 2:** STOP (3 small fixes).
+
+## COORD 15:54 UTC — remaining 3 small fixes applied, web lane banked
+- Added `DecisionMetrics` / `decisionMetrics` normalization in `types.ts` + `contract.ts`, guarded stale unlink with `activeFiles` in `export-replays.mjs`, validated every `stats[i]` entry in `replayProblems`, and re-exported all 3 demo replays cleanly.
+- Verified `npm run typecheck`, `npm run build`, `npm test`, and `scripts/hygiene_check.py --git-log`.

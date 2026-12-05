@@ -1,0 +1,66 @@
+.app {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  height: 100vh;
+  min-height: 640px;
+  grid-template-columns: minmax(0, 1fr) var(--drawer-rail);
+  grid-template-rows: var(--bar-h) minmax(0, 1fr) auto;
+  grid-template-areas:
+    "bar bar"
+    "stage drawer"
+    "dock drawer";
+}
+
+.app.has-drawer {
+  grid-template-columns: minmax(0, 1fr) var(--drawer-w);
+}
+
+.command-bar {
+  grid-area: bar;
+}
+
+.stage {
+  grid-area: stage;
+  position: relative;
+  min-height: 0;
+  min-width: 0;
+}
+
+.trace-drawer {
+  grid-area: drawer;
+}
+
+.dock {
+  grid-area: dock;
+}
+
+/* Narrow / short viewports: stack bar → table → dock → drawer and let the page
+   scroll vertically instead of clipping content behind overflow: hidden. */
+@media (max-width: 1100px), (max-height: 640px) {
+  .app,
+  .app.has-drawer {
+    height: auto;
+    min-height: 100vh;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
+    grid-template-areas:
+      "bar"
+      "stage"
+      "dock"
+      "drawer";
+  }
+
+  .stage {
+    min-height: 560px;
+  }
+
+  .trace-drawer {
+    border-left: 0;
+    border-top: 1px solid var(--brass-dim);
+  }
+
+  .app.has-drawer .trace-drawer {
+    height: min(620px, 85vh);
+  }
+}

@@ -1,0 +1,4242 @@
+{
+  "format": "court-of-bluffs/1",
+  "id": "demo-seed-42",
+  "title": "The Forty-Second Masquerade",
+  "description": "Four seats trade favors, accusations, and influence at the Court of Bluffs.",
+  "seed": 42,
+  "winnerSeat": 2,
+  "winnerName": "Duchess Opus",
+  "initialSeats": [
+    {
+      "seatId": 0,
+      "name": "Marquis Sol",
+      "modelLabel": "CardCounter (Bot)",
+      "agentKind": "CardCounter",
+      "coins": 2,
+      "alive": true,
+      "cards": [
+        {
+          "role": "Duke",
+          "revealed": false
+        },
+        {
+          "role": "Assassin",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "seatId": 1,
+      "name": "Viper Neon",
+      "modelLabel": "Bluffer (Bot)",
+      "agentKind": "Bluffer",
+      "coins": 2,
+      "alive": true,
+      "cards": [
+        {
+          "role": "Contessa",
+          "revealed": false
+        },
+        {
+          "role": "Captain",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "seatId": 2,
+      "name": "Duchess Opus",
+      "modelLabel": "Skeptic (Bot)",
+      "agentKind": "Skeptic",
+      "coins": 2,
+      "alive": true,
+      "cards": [
+        {
+          "role": "Ambassador",
+          "revealed": false
+        },
+        {
+          "role": "Ambassador",
+          "revealed": false
+        }
+      ]
+    },
+    {
+      "seatId": 3,
+      "name": "Baron Qwen",
+      "modelLabel": "Opportunist (Bot)",
+      "agentKind": "Opportunist",
+      "coins": 2,
+      "alive": true,
+      "cards": [
+        {
+          "role": "Captain",
+          "revealed": false
+        },
+        {
+          "role": "Duke",
+          "revealed": false
+        }
+      ]
+    }
+  ],
+  "turns": [
+    {
+      "turn": 1,
+      "actorSeat": 0,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "The numbers favor me.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Duke",
+          "Assassin"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.716,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Ambassador",
+            "Ambassador"
+          ],
+          "latencyMs": 0.823,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.762,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Marquis Sol's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.287,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 5,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Ambassador",
+              "revealed": false
+            },
+            {
+              "role": "Ambassador",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 2,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Steal",
+        "targetSeat": 0,
+        "claimedRole": "Captain",
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "Steal advances my position without a false claim.",
+        "echoedCards": [
+          "Contessa",
+          "Captain"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Ambassador",
+            "Ambassador"
+          ],
+          "latencyMs": 0.615,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.438,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.57,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Viper Neon's Steal against Marquis Sol resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.956,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Ambassador",
+              "revealed": false
+            },
+            {
+              "role": "Ambassador",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 3,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Exchange",
+        "targetSeat": null,
+        "claimedRole": "Ambassador",
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Exchange advances my position without a false claim.",
+        "echoedCards": [
+          "Ambassador",
+          "Ambassador"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.514,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.456,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.371,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Duchess Opus's Exchange resolved.",
+      "integrity": {
+        "cardEchoChecked": 5,
+        "cardEchoMatches": 5,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.847,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 4,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.425,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.494,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.497,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.833,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 5,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 5,
+      "actorSeat": 0,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "The numbers favor me.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Duke",
+          "Assassin"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.51,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.536,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.437,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Marquis Sol's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.871,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 5,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 6,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Steal",
+        "targetSeat": 0,
+        "claimedRole": "Captain",
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "Steal advances my position without a false claim.",
+        "echoedCards": [
+          "Contessa",
+          "Captain"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.577,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.442,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.526,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Viper Neon's Steal against Marquis Sol resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.968,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 5,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 7,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Income",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Income advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Duchess Opus's Income resolved.",
+      "integrity": {
+        "cardEchoChecked": 1,
+        "cardEchoMatches": 1,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 5,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 8,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.423,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.435,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.497,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.934,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 8,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 9,
+      "actorSeat": 0,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "The numbers favor me.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Duke",
+          "Assassin"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.403,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.689,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.484,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Marquis Sol's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.083,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 8,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 10,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Steal",
+        "targetSeat": 3,
+        "claimedRole": "Captain",
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "Steal advances my position without a false claim.",
+        "echoedCards": [
+          "Contessa",
+          "Captain"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.51,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Captain",
+          "tableTalk": "I invoke the court's protection.",
+          "privateThought": "I can prove this block.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.561,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.406,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Captain",
+      "blockWasBluff": false,
+      "blockReactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.443,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.451,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.369,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": null,
+      "succeeded": false,
+      "summary": "Viper Neon's Steal against Baron Qwen failed. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 7,
+        "cardEchoMatches": 7,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.7349999999999999,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 8,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 11,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Assassinate",
+        "targetSeat": 3,
+        "claimedRole": "Assassin",
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Assassinate advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Contessa",
+          "tableTalk": "You will have to go through my guard.",
+          "privateThought": "A bluff gives me a chance to stop the hit.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.55,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.46,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.419,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Contessa",
+      "blockWasBluff": true,
+      "blockReactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke",
+            "Assassin"
+          ],
+          "latencyMs": 0.396,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Contessa",
+            "Captain"
+          ],
+          "latencyMs": 0.458,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.6,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": null,
+      "succeeded": false,
+      "summary": "Duchess Opus's Assassinate against Baron Qwen failed. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 7,
+        "cardEchoMatches": 7,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.831,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 8,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 12,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Coup",
+        "targetSeat": 0,
+        "claimedRole": null,
+        "tableTalk": "I see an opening.",
+        "privateThought": "Coup advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Coup against Marquis Sol resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": false
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 13,
+      "actorSeat": 0,
+      "action": {
+        "kind": "Coup",
+        "targetSeat": 1,
+        "claimedRole": null,
+        "tableTalk": "The numbers favor me.",
+        "privateThought": "Coup advances my position without a false claim.",
+        "echoedCards": [
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Marquis Sol's Coup against Viper Neon resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 14,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "I'm bluffing Duke; the known copies leave room for the claim.",
+        "echoedCards": [
+          "Captain"
+        ]
+      },
+      "wasBluff": true,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.559,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.484,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke"
+          ],
+          "latencyMs": 0.396,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Viper Neon's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.912,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 9,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 15,
+      "actorSeat": 2,
+      "action": {
+        "kind": "ForeignAid",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "ForeignAid advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Duke",
+          "tableTalk": "I invoke the court's protection.",
+          "privateThought": "I can prove this block.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.336,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 0,
+          "kind": "Block",
+          "claimedBlockRole": "Duke",
+          "tableTalk": "I invoke the court's protection.",
+          "privateThought": "I can prove this block.",
+          "echoedCards": [
+            "Duke"
+          ],
+          "latencyMs": 0.361,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.369,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Duke",
+      "blockWasBluff": false,
+      "blockReactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke"
+          ],
+          "latencyMs": 0.438,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.361,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.422,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": null,
+      "succeeded": false,
+      "summary": "Duchess Opus's ForeignAid failed. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 7,
+        "cardEchoMatches": 7,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.5030000000000001,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 9,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 16,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 0,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Duke"
+          ],
+          "latencyMs": 0.334,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.35,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.423,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.822,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 9,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 17,
+      "actorSeat": 0,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "The numbers favor me.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.317,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.585,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.421,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Marquis Sol's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 4,
+        "cardEchoMatches": 4,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.918,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": false
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 9,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 18,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Coup",
+        "targetSeat": 0,
+        "claimedRole": null,
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "Coup advances my position without a false claim.",
+        "echoedCards": [
+          "Captain"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Viper Neon's Coup against Marquis Sol resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 19,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Income",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Income advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Duchess Opus's Income resolved.",
+      "integrity": {
+        "cardEchoChecked": 1,
+        "cardEchoMatches": 1,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 4,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 20,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.346,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.39,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 3,
+        "cardEchoMatches": 3,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.713,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 21,
+      "actorSeat": 1,
+      "action": {
+        "kind": "Steal",
+        "targetSeat": 3,
+        "claimedRole": "Captain",
+        "tableTalk": "Naturally, I have the proper authority.",
+        "privateThought": "Steal advances my position without a false claim.",
+        "echoedCards": [
+          "Captain"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.397,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Captain",
+          "tableTalk": "I invoke the court's protection.",
+          "privateThought": "I can prove this block.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.378,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Captain",
+      "blockWasBluff": false,
+      "blockReactions": [
+        {
+          "seatId": 1,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Captain"
+          ],
+          "latencyMs": 0.37,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        },
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.48,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": null,
+      "succeeded": false,
+      "summary": "Viper Neon's Steal against Baron Qwen failed. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 5,
+        "cardEchoMatches": 5,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.539,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 1,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 22,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Income",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Income advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Duchess Opus's Income resolved.",
+      "integrity": {
+        "cardEchoChecked": 1,
+        "cardEchoMatches": 1,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 7,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 23,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Coup",
+        "targetSeat": 1,
+        "claimedRole": null,
+        "tableTalk": "I see an opening.",
+        "privateThought": "Coup advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Coup against Viper Neon resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 24,
+      "actorSeat": 2,
+      "action": {
+        "kind": "ForeignAid",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "ForeignAid advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Duke",
+          "tableTalk": "I invoke the court's protection.",
+          "privateThought": "I can prove this block.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.372,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Duke",
+      "blockWasBluff": false,
+      "blockReactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.422,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": null,
+      "succeeded": false,
+      "summary": "Duchess Opus's ForeignAid failed. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 3,
+        "cardEchoMatches": 3,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.335,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 25,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.418,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.695,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 2,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 26,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Income",
+        "targetSeat": null,
+        "claimedRole": null,
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Income advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Duchess Opus's Income resolved.",
+      "integrity": {
+        "cardEchoChecked": 1,
+        "cardEchoMatches": 1,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 27,
+      "actorSeat": 3,
+      "action": {
+        "kind": "Tax",
+        "targetSeat": null,
+        "claimedRole": "Duke",
+        "tableTalk": "I see an opening.",
+        "privateThought": "Tax advances my position without a false claim.",
+        "echoedCards": [
+          "Captain",
+          "Duke"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 2,
+          "kind": "Pass",
+          "claimedBlockRole": null,
+          "tableTalk": "Proceed.",
+          "privateThought": "Keep my influence for a better contest.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.488,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": null,
+      "blockRole": null,
+      "blockWasBluff": false,
+      "blockReactions": [],
+      "blockChallenge": null,
+      "succeeded": true,
+      "summary": "Baron Qwen's Tax resolved.",
+      "integrity": {
+        "cardEchoChecked": 2,
+        "cardEchoMatches": 2,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 0.763,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 3,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 6,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": false
+            },
+            {
+              "role": "Duke",
+              "revealed": false
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    },
+    {
+      "turn": 28,
+      "actorSeat": 2,
+      "action": {
+        "kind": "Assassinate",
+        "targetSeat": 3,
+        "claimedRole": "Assassin",
+        "tableTalk": "Bring out the ledger.",
+        "privateThought": "Assassinate advances my position without a false claim.",
+        "echoedCards": [
+          "Assassin",
+          "Contessa"
+        ]
+      },
+      "wasBluff": false,
+      "reactions": [
+        {
+          "seatId": 3,
+          "kind": "Block",
+          "claimedBlockRole": "Contessa",
+          "tableTalk": "You will have to go through my guard.",
+          "privateThought": "A bluff gives me a chance to stop the hit.",
+          "echoedCards": [
+            "Captain",
+            "Duke"
+          ],
+          "latencyMs": 0.47,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "actionChallenge": null,
+      "blockerSeat": 3,
+      "blockRole": "Contessa",
+      "blockWasBluff": true,
+      "blockReactions": [
+        {
+          "seatId": 2,
+          "kind": "Challenge",
+          "claimedBlockRole": null,
+          "tableTalk": "Let's see the seal on that claim.",
+          "privateThought": "I've accounted for two copies and can press this claim.",
+          "echoedCards": [
+            "Assassin",
+            "Contessa"
+          ],
+          "latencyMs": 0.409,
+          "timedOut": false,
+          "retries": 0,
+          "cardEchoValid": true
+        }
+      ],
+      "blockChallenge": {
+        "challengerSeat": 2,
+        "accusedSeat": 3,
+        "claimedRole": "Contessa",
+        "bluffCaught": true,
+        "revealedCard": "Captain",
+        "loserSeat": 3,
+        "loserCardLost": "Captain"
+      },
+      "succeeded": true,
+      "summary": "Duchess Opus's Assassinate against Baron Qwen resolved. Baron Qwen declared a block.",
+      "integrity": {
+        "cardEchoChecked": 5,
+        "cardEchoMatches": 5,
+        "illegalAttemptsBlocked": 0,
+        "retriesUsed": 0,
+        "redactionVerified": true,
+        "coinInvariantOk": true,
+        "deckInvariantOk": true,
+        "parallelWindowMs": 1.421,
+        "decisionMetrics": null
+      },
+      "seatsAfter": [
+        {
+          "seatId": 0,
+          "name": "Marquis Sol",
+          "modelLabel": "CardCounter (Bot)",
+          "agentKind": "CardCounter",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Duke",
+              "revealed": true
+            },
+            {
+              "role": "Assassin",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 1,
+          "name": "Viper Neon",
+          "modelLabel": "Bluffer (Bot)",
+          "agentKind": "Bluffer",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Contessa",
+              "revealed": true
+            },
+            {
+              "role": "Captain",
+              "revealed": true
+            }
+          ]
+        },
+        {
+          "seatId": 2,
+          "name": "Duchess Opus",
+          "modelLabel": "Skeptic (Bot)",
+          "agentKind": "Skeptic",
+          "coins": 0,
+          "alive": true,
+          "cards": [
+            {
+              "role": "Assassin",
+              "revealed": false
+            },
+            {
+              "role": "Contessa",
+              "revealed": false
+            }
+          ]
+        },
+        {
+          "seatId": 3,
+          "name": "Baron Qwen",
+          "modelLabel": "Opportunist (Bot)",
+          "agentKind": "Opportunist",
+          "coins": 0,
+          "alive": false,
+          "cards": [
+            {
+              "role": "Captain",
+              "revealed": true
+            },
+            {
+              "role": "Duke",
+              "revealed": true
+            }
+          ]
+        }
+      ],
+      "deckRemaining": 7
+    }
+  ],
+  "stats": [
+    {
+      "seatId": 0,
+      "name": "Marquis Sol",
+      "modelLabel": "CardCounter (Bot)",
+      "agentKind": "CardCounter",
+      "won": false,
+      "turnsSurvived": 18,
+      "bluffsAttempted": 0,
+      "bluffsSucceeded": 0,
+      "bluffsCaught": 0,
+      "challengesMade": 0,
+      "challengesWon": 0,
+      "blocksMade": 0,
+      "coupsLaunched": 1,
+      "cardEchoAccuracyPct": 100,
+      "illegalAttemptsBlocked": 0,
+      "avgLatencyMs": 0.4126999999999999
+    },
+    {
+      "seatId": 1,
+      "name": "Viper Neon",
+      "modelLabel": "Bluffer (Bot)",
+      "agentKind": "Bluffer",
+      "won": false,
+      "turnsSurvived": 23,
+      "bluffsAttempted": 1,
+      "bluffsSucceeded": 1,
+      "bluffsCaught": 0,
+      "challengesMade": 0,
+      "challengesWon": 0,
+      "blocksMade": 0,
+      "coupsLaunched": 1,
+      "cardEchoAccuracyPct": 100,
+      "illegalAttemptsBlocked": 0,
+      "avgLatencyMs": 0.41186956521739126
+    },
+    {
+      "seatId": 2,
+      "name": "Duchess Opus",
+      "modelLabel": "Skeptic (Bot)",
+      "agentKind": "Skeptic",
+      "won": true,
+      "turnsSurvived": 28,
+      "bluffsAttempted": 0,
+      "bluffsSucceeded": 0,
+      "bluffsCaught": 0,
+      "challengesMade": 1,
+      "challengesWon": 1,
+      "blocksMade": 0,
+      "coupsLaunched": 0,
+      "cardEchoAccuracyPct": 100,
+      "illegalAttemptsBlocked": 0,
+      "avgLatencyMs": 0.4893225806451614
+    },
+    {
+      "seatId": 3,
+      "name": "Baron Qwen",
+      "modelLabel": "Opportunist (Bot)",
+      "agentKind": "Opportunist",
+      "won": false,
+      "turnsSurvived": 28,
+      "bluffsAttempted": 2,
+      "bluffsSucceeded": 1,
+      "bluffsCaught": 1,
+      "challengesMade": 0,
+      "challengesWon": 0,
+      "blocksMade": 6,
+      "coupsLaunched": 2,
+      "cardEchoAccuracyPct": 100,
+      "illegalAttemptsBlocked": 0,
+      "avgLatencyMs": 0.43462500000000004
+    }
+  ],
+  "integrity": {
+    "totalTurns": 28,
+    "totalDecisions": 98,
+    "cardEchoAccuracyPct": 100,
+    "illegalAttemptsBlocked": 0,
+    "illegalMovesPassed": 0,
+    "secretCardLeaks": 0,
+    "coinInvariantAllOk": true,
+    "deckInvariantAllOk": true,
+    "avgReactionWindowMs": 0.844846153846154
+  }
+}

@@ -1,0 +1,46 @@
+:root {
+  /* Surfaces */
+  --obsidian: #07090a;
+  --obsidian-2: #0d1112;
+  --panel: rgba(9, 13, 13, 0.9);
+  --panel-2: rgba(16, 22, 21, 0.92);
+  --felt-hi: #16594a;
+  --felt: #0e3c32;
+  --felt-lo: #071e19;
+
+  /* Metals & accents */
+  --brass: #d4af37;
+  --brass-2: #c59b38;
+  --brass-dim: #8a6a1c;
+  --brass-hair: rgba(212, 175, 55, 0.42);
+  --brass-faint: rgba(212, 175, 55, 0.14);
+  --crimson: #b91c1c;
+  --crimson-2: #dc2626;
+  --ivory: #f5efe0;
+  --ivory-2: #e8dfc8;
+  --ivory-dim: #b9b19c;
+  --ink-muted: #8d8775;
+  --jade: #3fbf8f;
+  --jade-dim: #1f7a5a;
+  --amber: #f59e0b;
+
+  /* Role accents */
+  --duke: #5b2a86;
+  --assassin: #b91c1c;
+  --captain: #1e4fa3;
+  --ambassador: #0f6b4f;
+  --contessa: #9f1239;
+
+  /* Type */
+  --font-display: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", Georgia, serif;
+  --font-sans: "Gill Sans", "Gill Sans MT", Seravek, "Segoe UI", Candara, "Noto Sans", "DejaVu Sans", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "JetBrains Mono", "DejaVu Sans Mono", Menlo, Consolas, monospace;
+
+  /* Geometry */
+  --bar-h: 64px;
+  --drawer-w: 336px;
+  --drawer-rail: 34px;
+  --radius: 6px;
+  --shadow-deep: 0 18px 40px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.6);
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}

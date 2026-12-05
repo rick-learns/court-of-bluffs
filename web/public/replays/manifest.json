@@ -1,0 +1,26 @@
+{
+  "format": "court-of-bluffs/manifest-1",
+  "replays": [
+    {
+      "id": "demo-seed-42",
+      "title": "The Forty-Second Masquerade",
+      "file": "demo-seed-42.json",
+      "description": "Four seats trade favors, accusations, and influence at the Court of Bluffs.",
+      "seed": 42
+    },
+    {
+      "id": "demo-seed-1717",
+      "title": "Duel of the Velvet Masks",
+      "file": "demo-seed-1717.json",
+      "description": "Four seats trade favors, accusations, and influence at the Court of Bluffs.",
+      "seed": 1717
+    },
+    {
+      "id": "demo-seed-2026",
+      "title": "The Midnight Ballot",
+      "file": "demo-seed-2026.json",
+      "description": "Four seats trade favors, accusations, and influence at the Court of Bluffs.",
+      "seed": 2026
+    }
+  ]
+}
